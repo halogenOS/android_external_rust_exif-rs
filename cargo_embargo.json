@@ -1,0 +1,17 @@
+{
+  "features": [],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "module_name_overrides": {
+    "external_rust_crates_exif_license": "external_rust_crates_exif-rust_license",
+    "libexif": "libexif_rust"
+  },
+  "package": {
+    "exif": {
+      "srcs": [
+        "src/**/*.rs",
+        "NEWS"
+      ]
+    }
+  }
+}
